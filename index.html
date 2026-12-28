@@ -204,7 +204,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 .hero{grid-template-columns:minmax(0,1fr)}
 .hero-marcas{display:none!important}
 @media(min-width:980px){.hero{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.hero-marcas{display:flex!important}}
-.atalho{transition:transform .15s}.atalho:hover{transform:translateY(-2px)}
+.marca span+span{transition:color .15s}.marca:hover span+span{color:#B07E00;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}.atalho{transition:transform .15s}.atalho:hover{transform:translateY(-2px)}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 </style>
 </head>
@@ -235,21 +235,23 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </div>
 
 </div>
-<div class="hero-marcas" style="position: relative; font-family: 'Red Hat Display', sans-serif; font-size: clamp(40px, 4vw, 58px); line-height: 1; letter-spacing: -0.03em; padding: 24px 0; flex-direction: column; gap: 20px">
+<nav class="hero-marcas" aria-label="Produtos e serviços da ecSys" style="position: relative; font-family: 'Red Hat Display', sans-serif; font-size: clamp(34px, 3.1vw, 46px); line-height: 1; letter-spacing: -0.03em; padding: 22px 0; flex-direction: column; gap: 16px">
 <div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 0; width: 1.5em; background: #FFC931; border-radius: 6px"></div>
-<div style="position: relative; display: flex"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">Sys</span></div>
-<div style="position: relative; display: flex"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">oarPlay</span></div>
-<div style="position: relative; display: flex"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">Busca</span></div>
-<div style="position: relative; display: flex"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">PDV</span></div>
-<div style="position: relative; display: flex"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">Gestão</span></div>
-</div>
+<a href="#sobre" class="marca" aria-label="Sobre a ecSys" style="position: relative; display: flex; color: #0C1524; text-decoration: none"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">Sys</span></a>
+<a href="#p-ecoarplay" class="marca" aria-label="EcoarPlay" style="position: relative; display: flex; color: #0C1524; text-decoration: none"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">oarPlay</span></a>
+<a href="#p-ecbusca" class="marca" aria-label="ecBusca" style="position: relative; display: flex; color: #0C1524; text-decoration: none"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">Busca</span></a>
+<a href="#p-ecpdv" class="marca" aria-label="ecPDV" style="position: relative; display: flex; color: #0C1524; text-decoration: none"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">PDV</span></a>
+<a href="#p-ecgestao" class="marca" aria-label="ecGestão" style="position: relative; display: flex; color: #0C1524; text-decoration: none"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">Gestão</span></a>
+<a href="#sob-medida" class="marca" aria-label="ecSobMedida: desenvolvimento sob medida" style="position: relative; display: flex; color: #0C1524; text-decoration: none"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">SobMedida</span></a>
+<a href="#presenca-digital" class="marca" aria-label="ecPosicionamento: presença no Google e nas IAs" style="position: relative; display: flex; color: #0C1524; text-decoration: none"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">Posicionamento</span></a>
+</nav>
 </section>
 
 <section id="produtos" style="background: #0C1524; color: #FFFFFF">
 <div style="max-width: 1320px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
 <span style="border: 1px solid #FFFFFF; font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 4px">Disponível</span>
-<h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em">EcoarPlay</h2>
+<h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em; scroll-margin-top: 24px" id="p-ecoarplay">EcoarPlay</h2>
 <p style="margin: 0; font-size: 19px; color: #D5DCE5">Rádio indoor para lojas, redes, restaurantes, academias e clínicas. Música ambiente, campanhas e avisos programados por unidade e por horário.</p>
 <ul style="margin: 0; padding-left: 20px; color: #D5DCE5; display: flex; flex-direction: column; gap: 8px">
 <li>Você programa todas as unidades pela web</li>
@@ -270,7 +272,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 <div style="max-width: 1320px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 56px">
 <div style="display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
 <span style="border: 1px solid #0C1524; font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 4px">Lançamento em breve</span>
-<h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 500; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em"><span style="font-weight: 900">ec</span>Busca</h2>
+<h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 500; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em; scroll-margin-top: 24px" id="p-ecbusca"><span style="font-weight: 900">ec</span>Busca</h2>
 <p style="margin: 0; font-size: 19px">Acha compras públicas que valem a pena, ajuda a decidir o lance e acompanha cada venda até o dinheiro entrar.</p>
 <p style="margin: 0; color: #3B4757"><strong style="color: #0C1524">Para quem:</strong> empresas e MEIs que vendem, ou querem vender, produtos e serviços para o governo.</p>
 <a href="#contato" data-interesse="Quero saber quando o ecBusca for lançado" style="color: #0C1524; font-weight: 700; padding: 10px 0">Quero saber quando o ecBusca for lançado</a>
@@ -295,7 +297,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 64px 56px">
 <article style="display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
-<h3 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 500"><span style="font-weight: 900">ec</span>PDV</h3>
+<h3 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 500; scroll-margin-top: 24px" id="p-ecpdv"><span style="font-weight: 900">ec</span>PDV</h3>
 <p style="margin: 0; font-size: 19px">Frente de caixa para vender mesmo quando a internet cai.</p>
 <p style="margin: 0; color: #3B4757"><strong style="color: #0C1524">Para quem:</strong> lojas, lanchonetes, restaurantes e outros comércios que precisam de um PDV para vender e não podem parar a fila.</p>
 <div style="align-self: stretch; border-top: 2px solid #0C1524; padding-top: 16px; display: flex; flex-direction: column; gap: 10px">
@@ -311,7 +313,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 <a href="#contato" data-interesse="Quero saber quando o ecPDV for lançado" style="color: #0C1524; font-weight: 700; padding: 10px 0">Quero saber quando o ecPDV for lançado</a>
 </article>
 <article style="display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
-<h3 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 500"><span style="font-weight: 900">ec</span>Gestão</h3>
+<h3 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 500; scroll-margin-top: 24px" id="p-ecgestao"><span style="font-weight: 900">ec</span>Gestão</h3>
 <p style="margin: 0; font-size: 19px">Sistema de gestão que junta vendas, estoque e dinheiro.</p>
 <p style="margin: 0; color: #3B4757"><strong style="color: #0C1524">Para quem:</strong> donos de lojas, restaurantes e outros comércios, com uma unidade ou com várias empresas e filiais.</p>
 <div style="align-self: stretch; border-top: 2px solid #0C1524; padding-top: 16px; display: flex; flex-direction: column; gap: 10px">

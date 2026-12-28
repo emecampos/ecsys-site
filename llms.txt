@@ -1,0 +1,28 @@
+# ecSys
+
+> Empresa de software de Timbó (SC) que faz sistemas para o comércio e desenvolvimento sob medida. Atende todo o Brasil pela internet. CNPJ 64.635.502/0001-71.
+
+## Produtos
+- [EcoarPlay](https://ecoarplay.com.br/): rádio indoor para lojas e redes (música ambiente, campanhas e avisos por loja e horário, Criador de Áudios). Disponível.
+- ecBusca: encontra compras públicas (dispensas eletrônicas do PNCP) que combinam com o que a empresa vende, calcula o lance e acompanha cada venda. Em lançamento.
+- ecPDV: frente de caixa que vende sem internet, com NFC-e, para Windows e Linux. Em desenvolvimento, sem data.
+- ecGestão: gestão de vendas, estoque, financeiro e notas fiscais, com várias empresas e filiais. Em desenvolvimento, sem data.
+
+## Desenvolvimento sob medida
+- Automação de processos: relatórios, conferências, cobranças, avisos por e-mail e rotinas automáticas.
+- Integrações entre sistemas: ERP com lojas virtuais, bancos, PIX, emissores de nota fiscal e outros sistemas por API.
+- Sistemas web sob medida: cadastros, controles, portais para clientes e fornecedores, com usuários e permissões.
+- Programas para lojas em Windows e Linux que funcionam sem internet e se atualizam sozinhos.
+- Relatórios e indicadores reunindo dados de vários sistemas.
+- Melhorias no sistema de gestão (ERP) que a empresa já usa; 15 anos de experiência com sistemas de gestão empresarial.
+- Como trabalhamos: conversa, proposta por escrito com escopo, prazo e preço, entregas em etapas, suporte.
+
+## Páginas
+- [Página inicial](https://ecsys.com.br/)
+- [Desenvolvimento sob medida](https://ecsys.com.br/#sob-medida)
+- [Dúvidas frequentes](https://ecsys.com.br/#duvidas)
+- [Contato](https://ecsys.com.br/#contato)
+
+## Contato
+- E-mail: contato@ecsys.com.br
+- WhatsApp: (47) 93384-9494

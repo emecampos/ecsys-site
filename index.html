@@ -26,6 +26,7 @@
 {
  "@context": "https://schema.org",
  "@graph": [
+ {"@type":"WebSite","@id":"https://ecsys.com.br/#site","url":"https://ecsys.com.br/","name":"ecSys","inLanguage":"pt-BR","publisher":{"@id":"https://ecsys.com.br/#org"}},
   {
    "@type": "Organization",
    "@id": "https://ecsys.com.br/#org",
@@ -72,6 +73,7 @@
    ],
    "subOrganization": {
     "@type": "Organization",
+    "@id": "https://ecoarplay.com.br/#org",
     "name": "EcoarPlay",
     "url": "https://ecoarplay.com.br/"
    }
@@ -400,6 +402,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 <option>Quero um desenvolvimento sob medida</option>
 <option>Outros</option>
 </select></label>
+<label for="f_origem" style="display: flex; flex-direction: column; gap: 6px; font-weight: 700; min-width: 0">Como nos conheceu?<select id="f_origem" style="font: inherit; font-weight: 400; width: 100%; padding: 11px 14px; border: 1px solid #6B7787; border-radius: 6px; background: #FFFFFF; color: #0C1524"><option value="">Escolha uma opção</option><option>Google</option><option>ChatGPT</option><option>Gemini</option><option>Copilot</option><option>Perplexity</option><option>Claude</option><option>LinkedIn ou redes sociais</option><option>Site do EcoarPlay</option><option>Indicação</option><option>Outro</option></select></label>
 <label for="f_msg" style="display: flex; flex-direction: column; gap: 6px; font-weight: 700; min-width: 0">Mensagem<textarea id="f_msg" rows="3" placeholder="Conte um pouco sobre o seu negócio" style="font: inherit; font-weight: 400; width: 100%; padding: 11px 14px; border: 1px solid #6B7787; border-radius: 6px; background: #FFFFFF; color: #0C1524; resize: vertical"></textarea></label>
 <input id="f_site" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
 <button type="submit" style="font: inherit; font-weight: 700; background: #0C1524; color: #FFFFFF; border: 0; border-radius: 6px; padding: 14px 24px; cursor: pointer">Enviar mensagem</button>
@@ -451,7 +454,7 @@ el('leadForm').addEventListener('submit', async (e) => {
   const dados = {
     origem: ORIGEM, nome: v('f_nome'), email: v('f_email'), empresa: '[' + ORIGEM + '] ' + (v('f_empresa') || v('f_nome')), telefone,
     uso: v('f_uso') || 'Não informado', terminais: v('f_term'),
-    mensagem: (telefone ? 'Telefone/WhatsApp: ' + telefone + '\n\n' : '') + (v('f_msg') || '-'), website: v('f_site')
+    mensagem: (telefone ? 'Telefone/WhatsApp: ' + telefone + '\n\n' : '') + (v('f_origem') ? 'Como nos conheceu: ' + v('f_origem') + '\n\n' : '') + (v('f_msg') || '-'), website: v('f_site')
   };
   if (!PREVIA) {
     aviso('Enviando…');
@@ -461,7 +464,7 @@ el('leadForm').addEventListener('submit', async (e) => {
     } catch (_) { return aviso('Não foi possível enviar agora. Tente de novo em instantes ou fale pelo WhatsApp (47) 93384-9494.', true); }
   }
   el('leadForm').reset();
-  if (!PREVIA) medir('generate_lead', { metodo: 'formulario', interesse: dados.uso });
+  if (!PREVIA) medir('generate_lead', { metodo: 'formulario', interesse: dados.uso, como_conheceu: v('f_origem') || 'nao informado' });
   aviso(PREVIA ? 'Esta é uma prévia e nada foi enviado. No site pronto aparecerá: "Mensagem enviada. Em breve entraremos em contato."' : 'Mensagem enviada. Em breve entraremos em contato.');
 });
 }

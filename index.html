@@ -425,7 +425,7 @@ const PREVIA = !/(^|\.)ecsys\.com\.br$/.test(location.hostname);
 const API_CONTATO = 'https://app.ecoarplay.com.br/api/contato/';
 const ORIGEM = 'ecSys';
 // Google Analytics: preencher com o ID da propriedade do ecsys.com.br (G-XXXXXXXXXX). Vazio = sem medição.
-const GA_ID = '';
+const GA_ID = 'G-Z7WNB4EM3B';
 if (GA_ID && !PREVIA) {
   const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
   window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', GA_ID);

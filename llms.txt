@@ -1,6 +1,6 @@
 # ecSys
 
-> Empresa de software de Timbó (SC) que faz sistemas para o comércio e desenvolvimento sob medida. Atende todo o Brasil pela internet. CNPJ 64.635.502/0001-71.
+> Empresa de software de Timbó (SC) que ajuda empreendedores a usar a tecnologia a favor do negócio: sistemas prontos para o comércio, desenvolvimento sob medida e presença da empresa no Google e nas IAs. Atende todo o Brasil pela internet. CNPJ 64.635.502/0001-71.
 
 ## Produtos
 - [EcoarPlay](https://ecoarplay.com.br/): rádio indoor para lojas e redes (música ambiente, campanhas e avisos por loja e horário, Criador de Áudios). Disponível.

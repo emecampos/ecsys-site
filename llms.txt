@@ -18,7 +18,7 @@
 - Como trabalhamos: conversa, proposta por escrito com escopo, prazo e preço, entregas em etapas, suporte.
 
 ## Presença no Google e nas IAs
-- Preparamos o site e os cadastros da empresa para aparecer nos buscadores (Google, Google Maps, Bing) e nas inteligências artificiais (ChatGPT, Gemini, Microsoft Copilot, Perplexity, Claude).
+- Preparamos o site e os cadastros da empresa para aparecer nos buscadores (Google, Google Maps, Bing) e nas inteligências artificiais (ChatGPT, Gemini, Microsoft Copilot, Perplexity, Claude, Meta AI, Grok, DeepSeek).
 - Inclui: revisão ou criação do site, dados estruturados, Google Search Console, Bing Webmaster, Perfil da Empresa no Google, preparo para assistentes de IA, medição de contatos (Google Analytics e "Como nos conheceu?").
 - Cobrança: implantação única e acompanhamento mensal opcional, com proposta por escrito.
 - Resultado no site do EcoarPlay (produto da ecSys), comparando visitas por semana antes e depois dos ajustes (out a dez/2026): +107% visitas, +186% visitas vindas do ChatGPT, +80% visitas vindas do Google.

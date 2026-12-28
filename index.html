@@ -69,6 +69,14 @@
     {
      "@type": "Brand",
      "name": "ecGestão"
+    },
+    {
+     "@type": "Brand",
+     "name": "ecSobMedida"
+    },
+    {
+     "@type": "Brand",
+     "name": "ecPosicionamento"
     }
    ],
    "subOrganization": {
@@ -80,7 +88,7 @@
   },
   {
    "@type": "Service",
-   "name": "Desenvolvimento de software sob medida",
+   "name": "ecSobMedida: desenvolvimento de software sob medida",
    "serviceType": "Automação de processos, integração de sistemas, sistemas web e programas para lojas",
    "provider": {
     "@id": "https://ecsys.com.br/#org"
@@ -90,7 +98,7 @@
   },
   {
    "@type": "Service",
-   "name": "Presença no Google e nas IAs",
+   "name": "ecPosicionamento: presença no Google e nas IAs",
    "serviceType": "Otimização de sites para buscadores (SEO) e para inteligências artificiais (GEO): Google, Google Maps, Bing, ChatGPT, Gemini, Microsoft Copilot, Perplexity, Claude, Meta AI, Grok e DeepSeek",
    "description": "Revisão ou criação do site, dados estruturados, cadastro no Google Search Console e no Bing Webmaster, Perfil da Empresa no Google, preparo para assistentes de IA, medição de contatos e acompanhamento mensal.",
    "provider": {
@@ -193,18 +201,22 @@
 body{margin:0;background:#fff}
 [hidden]{display:none!important}
 a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3px}
+.hero{grid-template-columns:minmax(0,1fr)}
+.hero-marcas{display:none!important}
+@media(min-width:980px){.hero{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.hero-marcas{display:flex!important}}
+.atalho{transition:transform .15s}.atalho:hover{transform:translateY(-2px)}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div style="font-family: 'Red Hat Text', system-ui, sans-serif; color: #0C1524; background: #FFFFFF; font-size: 17px; line-height: 1.55">
 
-<header style="max-width: 1160px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<header style="max-width: 1320px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
 <a href="#inicio" style="color: #0C1524; text-decoration: none; font-family: 'Red Hat Display', sans-serif; font-size: 28px; line-height: 44px; letter-spacing: -0.02em"><span style="font-weight: 900">ec</span><span style="font-weight: 500">Sys</span></a>
 <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 0 28px">
 <a href="#produtos" style="color: #0C1524; text-decoration: none; font-weight: 500; line-height: 44px">Produtos</a>
-<a href="#sob-medida" style="color: #0C1524; text-decoration: none; font-weight: 500; line-height: 44px">Sob medida</a>
-<a href="#presenca-digital" style="color: #0C1524; text-decoration: none; font-weight: 500; line-height: 44px">Google e IAs</a>
+<a href="#sob-medida" style="color: #0C1524; text-decoration: none; font-weight: 500; line-height: 44px">ecSobMedida</a>
+<a href="#presenca-digital" style="color: #0C1524; text-decoration: none; font-weight: 500; line-height: 44px">ecPosicionamento</a>
 <a href="#sobre" style="color: #0C1524; text-decoration: none; font-weight: 500; line-height: 44px">Sobre</a>
 <a href="#duvidas" style="color: #0C1524; text-decoration: none; font-weight: 500; line-height: 44px">Dúvidas</a>
 <a href="#contato" style="color: #0C1524; text-decoration: none; font-weight: 500; line-height: 44px">Contato</a>
@@ -212,17 +224,18 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </header>
 
 <main>
-<section id="inicio" style="max-width: 1160px; margin: 0 auto; padding: 56px 24px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px; align-items: center">
+<section id="inicio" class="hero" style="max-width: 1320px; margin: 0 auto; padding: 40px 24px 80px; display: grid; gap: 40px 64px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 24px; align-items: flex-start">
-<h1 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(40px, 5.2vw, 64px); line-height: 1.04; letter-spacing: -0.03em; text-wrap: balance">Tecnologia para quem empreende e quer ir mais longe</h1>
-<p style="margin: 0; font-size: 19px; max-width: 32em; color: #3B4757">Do comércio aos serviços, a ecSys conecta a sua empresa às novas tecnologias: sistemas prontos como o EcoarPlay e o ecBusca, desenvolvimento sob medida e presença no Google e nas IAs para ser encontrada por novos clientes.</p>
+<h1 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.03em; text-wrap: balance">Tecnologias para quem empreende e quer ir mais longe</h1>
+<p style="margin: 0; font-size: 19px; max-width: 40em; color: #3B4757">Do comércio aos serviços, a ecSys conecta a sua empresa às novas tecnologias: sistemas prontos como o EcoarPlay e o ecBusca, desenvolvimento sob medida e presença no Google e nas IAs para ser encontrada por novos clientes.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 14px; width: 100%; max-width: 760px"><a href="#sob-medida" class="atalho" style="background: #FFC931; color: #0C1524; text-decoration: none; border-radius: 10px; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px"><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 24px; line-height: 1.1; letter-spacing: -0.01em"><span style="font-weight: 900">ec</span><span style="font-weight: 500">SobMedida</span></b><span style="color: #0C1524">Tem uma ideia, um processo para automatizar ou sistemas que precisam conversar? Desenvolvemos para a sua empresa.</span><span style="font-weight: 700; margin-top: 4px">Veja o que fazemos →</span></a><a href="#presenca-digital" class="atalho" style="background: #0C1524; color: #FFFFFF; text-decoration: none; border-radius: 10px; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px"><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 24px; line-height: 1.1; letter-spacing: -0.01em"><span style="font-weight: 900">ec</span><span style="font-weight: 500">Posicionamento</span></b><span style="color: #C9D3E0">Sua empresa encontrada no Google, no Bing, no ChatGPT, no Gemini e nas outras IAs.</span><span style="font-weight: 700; margin-top: 4px">Veja como funciona →</span></a></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#produtos" style="background: #0C1524; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 13px 24px; border-radius: 6px">Conhecer os produtos</a>
 <a href="#contato" style="border: 2px solid #0C1524; color: #0C1524; text-decoration: none; font-weight: 700; padding: 11px 22px; border-radius: 6px">Falar com a ecSys</a>
 </div>
-<p style="margin: 0; padding: 14px 18px; border-left: 6px solid #FFC931; background: #F6F8FA; border-radius: 0 6px 6px 0; max-width: 32em; font-size: 17px; color: #0C1524">Tem uma ideia, um processo para automatizar ou sistemas que precisam conversar entre si? Também desenvolvemos sob medida. <a href="#sob-medida" style="color: #0C1524; font-weight: 700">Veja o que fazemos</a><br>E colocamos a sua empresa no Google e nas IAs. <a href="#presenca-digital" style="color: #0C1524; font-weight: 700">Veja como</a></p>
+
 </div>
-<div style="position: relative; font-family: 'Red Hat Display', sans-serif; font-size: clamp(44px, 5.6vw, 70px); line-height: 1; letter-spacing: -0.03em; padding: 28px 0; display: flex; flex-direction: column; gap: 24px">
+<div class="hero-marcas" style="position: relative; font-family: 'Red Hat Display', sans-serif; font-size: clamp(40px, 4vw, 58px); line-height: 1; letter-spacing: -0.03em; padding: 24px 0; flex-direction: column; gap: 20px">
 <div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 0; width: 1.5em; background: #FFC931; border-radius: 6px"></div>
 <div style="position: relative; display: flex"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">Sys</span></div>
 <div style="position: relative; display: flex"><span style="width: 1.44em; text-align: right; font-weight: 900">ec</span><span style="font-weight: 500; padding-left: 0.1em">oarPlay</span></div>
@@ -233,7 +246,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </section>
 
 <section id="produtos" style="background: #0C1524; color: #FFFFFF">
-<div style="max-width: 1160px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px; align-items: center">
+<div style="max-width: 1320px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
 <span style="border: 1px solid #FFFFFF; font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 4px">Disponível</span>
 <h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em">EcoarPlay</h2>
@@ -254,7 +267,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </section>
 
 <section style="background: #EDF1F5">
-<div style="max-width: 1160px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 56px">
+<div style="max-width: 1320px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 56px">
 <div style="display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
 <span style="border: 1px solid #0C1524; font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 4px">Lançamento em breve</span>
 <h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 500; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em"><span style="font-weight: 900">ec</span>Busca</h2>
@@ -275,7 +288,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </div>
 </section>
 
-<section style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 48px">
+<section style="max-width: 1320px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="background: #FFC931; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 16px 48px">
 <h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(30px, 3.4vw, 40px); line-height: 1.1; letter-spacing: -0.02em">Em desenvolvimento</h2>
 <p style="margin: 0">O ecPDV e o ecGestão ainda não estão à venda e não têm data de lançamento. O que você lê abaixo é o que planejamos e pode mudar até lá.</p>
@@ -317,9 +330,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </section>
 
 <section id="sob-medida" style="background: #FFC931">
-<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="max-width: 1320px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 46em">
-<h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance">Desenvolvimento sob medida</h2>
+<h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance"><span style="font-weight: 900">ec</span><span style="font-weight: 500">SobMedida</span>: desenvolvimento sob medida</h2>
 <p style="margin: 0; font-size: 19px; color: #0C1524">Tem uma ideia de sistema, uma tarefa que toma horas da equipe ou dois sistemas que não conversam? A mesma equipe que faz os produtos da ecSys desenvolve a solução para a sua empresa.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px">
@@ -377,9 +390,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </section>
 
 <section id="presenca-digital" style="background: #0C1524; color: #FFFFFF">
-<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 44px">
+<div style="max-width: 1320px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 48em">
-<h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance">Sua empresa encontrada no Google e nas IAs</h2>
+<h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(34px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance"><span style="font-weight: 900">ec</span><span style="font-weight: 500">Posicionamento</span>: sua empresa encontrada no Google e nas IAs</h2>
 <p style="margin: 0; font-size: 19px; color: #C9D3E0">Hoje o cliente procura no Google, pergunta ao ChatGPT ou pede uma indicação ao Gemini. Preparamos o site e os cadastros da sua empresa para ela aparecer nesses lugares, e medimos quantos contatos vieram de cada um.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 14px">
@@ -426,7 +439,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </section>
 
 <section id="sobre" style="background: #EDF1F5">
-<div style="max-width: 1160px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px 56px">
+<div style="max-width: 1320px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px 56px">
 <h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(32px, 3.8vw, 44px); line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance">Quem desenvolve é quem atende você</h2>
 <div style="display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0">A ecSys é a empresa por trás do EcoarPlay, do ecBusca, do ecPDV e do ecGestão. Ficamos em Timbó, Santa Catarina, e vendemos pela internet.</p>
@@ -435,7 +448,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </div>
 </section>
 
-<section id="duvidas" style="max-width: 1160px; margin: 0 auto; padding: 88px 24px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px 56px; align-items: start">
+<section id="duvidas" style="max-width: 1320px; margin: 0 auto; padding: 88px 24px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px 56px; align-items: start">
 <h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(32px, 3.8vw, 44px); line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance">Dúvidas frequentes</h2>
 <div style="border-top: 1px solid #D5DCE5">
 <details style="border-bottom: 1px solid #D5DCE5"><summary style="cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 18px">A ecSys faz sistema sob medida para empresas pequenas?</summary><p style="margin: 0 0 18px; color: #3B4757; max-width: 40em">Sim. Atendemos de MEIs a redes com várias filiais. O projeto é do tamanho da necessidade: pode ser uma automação de uma tarefa só ou um sistema completo.</p></details>
@@ -449,7 +462,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </div>
 </section>
 
-<section id="contato" style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 40px 56px">
+<section id="contato" style="max-width: 1320px; margin: 0 auto; padding: 88px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 40px 56px">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: clamp(32px, 3.8vw, 44px); line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance">Conte o que sua empresa precisa</h2>
 <p style="margin: 0; color: #3B4757">Conte a sua ideia ou o processo que quer melhorar, ou peça para ser avisado quando o produto escolhido estiver pronto para testar. Respondemos em até 1 dia útil.</p>
@@ -495,7 +508,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </main>
 
 <footer style="background: #0C1524; color: #D5DCE5; font-size: 15px">
-<div style="max-width: 1160px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px">
+<div style="max-width: 1320px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px">
 <span>ecSys · CNPJ 64.635.502/0001-71 · Timbó, Santa Catarina · Atendemos todo o Brasil</span>
 <a href="https://ecoarplay.com.br" style="color: #FFFFFF">ecoarplay.com.br</a>
 </div>

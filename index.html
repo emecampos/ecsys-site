@@ -105,7 +105,8 @@
     "@id": "https://ecsys.com.br/#org"
    },
    "areaServed": "BR",
-   "url": "https://ecsys.com.br/#presenca-digital"
+   "url": "https://ecsys.com.br/#presenca-digital",
+   "offers": [{"@type":"Offer","name":"Implantação (site existente)","priceCurrency":"BRL","priceSpecification":{"@type":"PriceSpecification","minPrice":1500,"priceCurrency":"BRL"}},{"@type":"Offer","name":"Implantação com site novo","priceCurrency":"BRL","priceSpecification":{"@type":"PriceSpecification","minPrice":3000,"priceCurrency":"BRL"}},{"@type":"Offer","name":"Acompanhamento mensal","priceCurrency":"BRL","priceSpecification":{"@type":"PriceSpecification","minPrice":600,"priceCurrency":"BRL","unitText":"mês"}}]
   },
   {
    "@type": "SoftwareApplication",
@@ -186,7 +187,7 @@
      "name": "Quanto custa o serviço de presença no Google e nas IAs?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Cobramos uma implantação, uma vez só, e um acompanhamento mensal opcional. O valor depende do tamanho do site e de ser preciso ou não fazer um site novo. Enviamos a proposta por escrito antes de começar."
+      "text": "A implantação custa a partir de R$ 1.500, cobrada uma vez, para quem já tem site, e a partir de R$ 3.000 com um site novo. O acompanhamento mensal é opcional e custa a partir de R$ 600 por mês. O valor final vem numa proposta por escrito, antes de começar."
      }
     }
    ]
@@ -430,9 +431,11 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px">
-<div style="border: 1px solid #3B4F6B; border-radius: 8px; padding: 22px 24px; display: flex; flex-direction: column; gap: 6px"><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 19px">Implantação</b><span style="color: #C9D3E0">Tudo o que está acima, feito uma vez. Proposta por escrito com escopo, prazo e preço.</span></div>
-<div style="border: 1px solid #3B4F6B; border-radius: 8px; padding: 22px 24px; display: flex; flex-direction: column; gap: 6px"><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 19px">Acompanhamento mensal</b><span style="color: #C9D3E0">Opcional: relatório de visitas e contatos, textos novos no site, ajustes e teste mensal da sua empresa nas IAs.</span></div>
+<div style="border: 2px solid #FFC931; border-radius: 8px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px"><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 19px">Implantação</b><span style="color: #9FB0C6; font-size: 15px">a partir de</span><span><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 36px; color: #FFC931; letter-spacing: -0.02em">R$ 1.500</b> <span style="color: #C9D3E0">uma vez</span></span><span style="color: #C9D3E0">Para quem já tem site: revisão, ficha para os buscadores, Google, Bing, Perfil da Empresa, preparo para as IAs e medição de contatos.</span></div>
+<div style="border: 1px solid #3B4F6B; border-radius: 8px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px"><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 19px">Implantação com site novo</b><span style="color: #9FB0C6; font-size: 15px">a partir de</span><span><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 36px; color: #FFC931; letter-spacing: -0.02em">R$ 3.000</b> <span style="color: #C9D3E0">uma vez</span></span><span style="color: #C9D3E0">Tudo da implantação, com um site novo feito do zero, rápido e pronto para o celular.</span></div>
+<div style="border: 1px solid #3B4F6B; border-radius: 8px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px"><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 19px">Acompanhamento mensal</b><span style="color: #9FB0C6; font-size: 15px">a partir de</span><span><b style="font-family: 'Red Hat Display', sans-serif; font-weight: 900; font-size: 36px; color: #FFC931; letter-spacing: -0.02em">R$ 600</b> <span style="color: #C9D3E0">por mês</span></span><span style="color: #C9D3E0">Opcional: relatório de visitas e contatos, textos novos no site, ajustes e teste mensal da sua empresa nas IAs.</span></div>
 </div>
+<p style="margin: 0; color: #9FB0C6; max-width: 52em">O valor final depende do tamanho do site e vem numa proposta por escrito, antes de começar. O que você paga ao Google por anúncios, se quiser anunciar, não está incluído.</p>
 <p style="margin: 0; color: #9FB0C6; max-width: 52em">Ninguém pode garantir a primeira posição no Google nem a citação por uma IA. O que fazemos é deixar a sua empresa pronta para ser encontrada e mostrar, com números, o que mudou.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
 <a href="#contato" data-interesse="Quero que minha empresa seja encontrada no Google e nas IAs" style="background: #FFC931; color: #0C1524; text-decoration: none; font-weight: 700; padding: 13px 24px; border-radius: 6px">Quero ser encontrado</a>
@@ -461,7 +464,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFC931;outline-offset:3p
 <details style="border-bottom: 1px solid #D5DCE5"><summary style="cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 18px">O que é o ecBusca?</summary><p style="margin: 0 0 18px; color: #3B4757; max-width: 40em">É o sistema que encontra compras públicas (dispensas eletrônicas do PNCP) que combinam com o que a sua empresa vende, calcula o lance e acompanha cada venda. Está em fase de lançamento.</p></details>
 <details style="border-bottom: 1px solid #D5DCE5"><summary style="cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 18px">O EcoarPlay é da ecSys?</summary><p style="margin: 0 0 18px; color: #3B4757; max-width: 40em">Sim. O EcoarPlay, rádio indoor para lojas e redes, é um produto da ecSys e já está à venda.</p></details>
 <details style="border-bottom: 1px solid #D5DCE5"><summary style="cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 18px">Vocês fazem a minha empresa aparecer no Google e no ChatGPT?</summary><p style="margin: 0 0 18px; color: #3B4757; max-width: 40em">Preparamos o site e os cadastros para que o Google, o Bing, o ChatGPT, o Gemini, o Copilot, o Perplexity, o Claude, o Meta AI e outras IAs entendam o que a sua empresa faz e onde atende. Ninguém pode garantir posição ou citação, mas no site do EcoarPlay, produto da ecSys, as visitas dobraram e as vindas do ChatGPT quase triplicaram depois desse trabalho.</p></details>
-<details style="border-bottom: 1px solid #D5DCE5"><summary style="cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 18px">Quanto custa o serviço de presença no Google e nas IAs?</summary><p style="margin: 0 0 18px; color: #3B4757; max-width: 40em">Cobramos uma implantação, uma vez só, e um acompanhamento mensal opcional. O valor depende do tamanho do site e de ser preciso ou não fazer um site novo. Enviamos a proposta por escrito antes de começar.</p></details>
+<details style="border-bottom: 1px solid #D5DCE5"><summary style="cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 18px">Quanto custa o serviço de presença no Google e nas IAs?</summary><p style="margin: 0 0 18px; color: #3B4757; max-width: 40em">A implantação custa a partir de R$ 1.500, cobrada uma vez, para quem já tem site, e a partir de R$ 3.000 com um site novo. O acompanhamento mensal é opcional e custa a partir de R$ 600 por mês. O valor final vem numa proposta por escrito, antes de começar.</p></details>
 </div>
 </section>
 

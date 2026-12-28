@@ -20,7 +20,8 @@
 ## ecPosicionamento: presença no Google e nas IAs
 - Preparamos o site e os cadastros da empresa para aparecer nos buscadores (Google, Google Maps, Bing) e nas inteligências artificiais (ChatGPT, Gemini, Microsoft Copilot, Perplexity, Claude, Meta AI, Grok, DeepSeek).
 - Inclui: revisão ou criação do site, dados estruturados, Google Search Console, Bing Webmaster, Perfil da Empresa no Google, preparo para assistentes de IA, medição de contatos (Google Analytics e "Como nos conheceu?").
-- Cobrança: implantação única e acompanhamento mensal opcional, com proposta por escrito.
+- Preços: implantação a partir de R$ 1.500 (site existente) ou a partir de R$ 3.000 (com site novo), cobrada uma vez; acompanhamento mensal opcional a partir de R$ 600 por mês. Valor final em proposta por escrito.
+- ecSobMedida (desenvolvimento sob medida): preço sob consulta, com proposta por escrito.
 - Resultado no site do EcoarPlay (produto da ecSys), comparando visitas por semana antes e depois dos ajustes (out a dez/2026): +107% visitas, +186% visitas vindas do ChatGPT, +80% visitas vindas do Google.
 - Não garantimos posição no Google nem citação por IAs.
 

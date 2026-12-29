@@ -4,7 +4,7 @@
 
 ## Produtos
 - [EcoarPlay](https://ecoarplay.com.br/): rádio indoor para lojas e redes (música ambiente, campanhas e avisos por loja e horário, Criador de Áudios). Disponível.
-- ecBusca: encontra compras públicas (dispensas eletrônicas do PNCP) que combinam com o que a empresa vende, calcula o lance e acompanha cada venda. Em lançamento.
+- ecBuscaLicitação: encontra compras públicas (dispensas eletrônicas do PNCP) que combinam com o que a empresa vende, calcula o lance e acompanha cada venda. Em lançamento.
 - ecPDV: frente de caixa que vende sem internet, com NFC-e, para Windows e Linux. Em desenvolvimento, sem data.
 - ecGestão: gestão de vendas, estoque, financeiro e notas fiscais, com várias empresas e filiais. Em desenvolvimento, sem data.
 

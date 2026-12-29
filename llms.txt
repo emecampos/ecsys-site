@@ -29,8 +29,8 @@
 
 ## Páginas
 - [Página inicial](https://ecsys.com.br/)
-- [ecSobMedida: desenvolvimento sob medida](https://ecsys.com.br/#sob-medida)
-- [ecPosicionamento: presença no Google e nas IAs](https://ecsys.com.br/#presenca-digital)
+- [ecSobMedida: desenvolvimento sob medida](https://ecsys.com.br/ecsobmedida/)
+- [ecPosicionamento: presença no Google e nas IAs](https://ecsys.com.br/ecposicionamento/)
 - [Política de privacidade](https://ecsys.com.br/privacidade/)
 - [Dúvidas frequentes](https://ecsys.com.br/#duvidas)
 - [Contato](https://ecsys.com.br/#contato)

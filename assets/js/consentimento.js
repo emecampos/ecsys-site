@@ -11,7 +11,7 @@
   window.gtag = window.gtag || function () { dataLayer.push(arguments); };
   gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 
-  function ler() { try { var v = JSON.parse(localStorage.getItem(CHAVE) || 'null'); return v && v.v === VERSAO ? v : null; } catch (e) { return null; } }
+  function ler() { try { var v = JSON.parse(localStorage.getItem(CHAVE) || 'null'); if (!v || v.v !== VERSAO) return null; if (v.data && (Date.now() - Date.parse(v.data)) > 365 * 864e5) return null; return v; } catch (e) { return null; } }
   function gravar(estat) { var v = { v: VERSAO, estatisticas: !!estat, data: new Date().toISOString().slice(0, 10) }; try { localStorage.setItem(CHAVE, JSON.stringify(v)); } catch (e) {} return v; }
 
   var carregado = false;
@@ -36,8 +36,8 @@
 
   var css = '#ec-cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:760px;margin:0 auto;background:#0C1524;color:#F4F6F8;border-radius:12px;padding:18px 20px;box-shadow:0 8px 32px rgba(0,0,0,.35);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}'
     + '#ec-cookies p{margin:0 0 12px}#ec-cookies a{color:#FFC931}#ec-cookies .b{display:flex;flex-wrap:wrap;gap:8px}'
-    + '#ec-cookies button{font:inherit;font-weight:700;border-radius:6px;padding:9px 16px;cursor:pointer;border:2px solid #FFC931;background:transparent;color:#FFFFFF}'
-    + '#ec-cookies button.p{background:#FFC931;color:#0C1524}#ec-cookies button:focus-visible{outline:3px solid #FFFFFF;outline-offset:2px}'
+    + '#ec-cookies p,#ec-cookies label,#ec-cookies span{color:#F4F6F8}#ec-cookies button{font:inherit;font-weight:700;border-radius:6px;padding:9px 16px;cursor:pointer;border:2px solid #FFC931;background:transparent;color:#FFFFFF}'
+    + '#ec-cookies button:focus-visible{outline:3px solid #FFFFFF;outline-offset:2px}'
     + '#ec-cookies fieldset{border:1px solid #3B4F6B;border-radius:8px;margin:0 0 12px;padding:10px 14px}#ec-cookies label{display:flex;gap:10px;align-items:flex-start;margin:6px 0}#ec-cookies input{margin-top:4px;width:18px;height:18px}#ec-cookies small{color:#C9D3E0;display:block}';
   function abrir(personalizar) {
     var atual = ler();

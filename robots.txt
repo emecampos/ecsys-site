@@ -1,4 +1,33 @@
+# robots.txt de ecsys.com.br (revisado em 29/12/2026)
+# Regra geral: todo o site é público e pode ser lido.
 User-agent: *
+Allow: /
+
+# Robôs de busca e de resposta em tempo real: liberados de forma explícita.
+# Eles leem as páginas para mostrá-las nas buscas e citá-las nas respostas das IAs.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Meta-ExternalFetcher
+User-agent: DuckAssistBot
+Allow: /
+
+# Robôs que coletam textos para treinar modelos de IA (não fazem busca).
+# Liberados por enquanto. Decisão separada do Emerson: para bloquear, trocar
+# "Allow: /" por "Disallow: /" só neste bloco; os robôs de busca acima continuam liberados.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://ecsys.com.br/sitemap.xml
